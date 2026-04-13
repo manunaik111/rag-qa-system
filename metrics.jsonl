@@ -1,0 +1,8 @@
+{"timestamp": 1776071283.6380992, "query_hash": "8841b72a8640", "top_k": 5, "retrieval_latency_ms": 4177.26, "num_sources": 5}
+{"timestamp": 1776071293.0353348, "query_hash": "1d83d075f9e4", "top_k": 5, "retrieval_latency_ms": 13.2, "num_sources": 5}
+{"timestamp": 1776071379.8200998, "query_hash": "8bc535f2b002", "top_k": 5, "retrieval_latency_ms": 44.19, "num_sources": 5}
+{"timestamp": 1776071552.0264187, "query_hash": "a1dbedc9e0f0", "top_k": 5, "retrieval_latency_ms": 41.24, "num_sources": 5}
+{"timestamp": 1776071565.269863, "query_hash": "8bc535f2b002", "top_k": 5, "retrieval_latency_ms": 15.15, "num_sources": 5}
+{"timestamp": 1776071574.0250218, "query_hash": "0b14969c43cb", "top_k": 5, "retrieval_latency_ms": 18.99, "num_sources": 5}
+{"timestamp": 1776071584.7367704, "query_hash": "487b91042c7c", "top_k": 5, "retrieval_latency_ms": 16.17, "num_sources": 5}
+{"timestamp": 1776071591.2460537, "query_hash": "d339f720de1f", "top_k": 5, "retrieval_latency_ms": 9.16, "num_sources": 5}
